@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "titulo": "Pastel de Chocolate",
+    "descripcion": "Sabroso pastel de chocolate casero",
+    "precio": 35000,
+    "imagen": "https://i.imgur.com/FULDl6F.jpeg",
+    "forma": "Redondo",
+    "tamanio": "Mediano",
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "titulo": "Pastel de Fresa",
+    "descripcion": "Sabroso pastel de fresas hecho con productos totalmente naturales",
+    "precio": 32000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNWOk3-I8ywSi8ppWnms8WxHWxVjYNNo4R1w&s",
+    "forma": "Redondo",
+    "tamanio": "Grande",
+    "stock": 3
+  },
+  {
+    "id": 3,
+    "titulo": "Pastel de Vainilla",
+    "descripcion": "delicioso pastel de  vainilla",
+    "precio": 12000,
+    "imagen": "https://cdn7.kiwilimon.com/recetaimagen/40634/640x640/54314.jpg.webp",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 4
+  },
+  {
+    "id": 4,
+    "titulo": "Pastel de durazno",
+    "descripcion": "Delicioso pastel de duraznos en tarro",
+    "precio": 15000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKyZ-RbRbV6-Zvnb-svVpRo2pXCPaJvWR5Cw&s",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 6
+  },
+  {
+    "id": 5,
+    "titulo": "Pastel de manjars",
+    "descripcion": "Delicioso pastel de majar casero",
+    "precio": 18700,
+    "imagen": "https://img.delicious.com.au/YoAQRKPR/del/2024/03/choc-caramel-fudge-layer-cake-208457-2.jpg",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 1
+  },
+  {
+    "id": 6,
+    "titulo": "Pastel de moras",
+    "descripcion": "Delicioso pastel de moras",
+    "precio": 28000,
+    "imagen": "https://www.miriros.cl/wp-content/uploads/2024/02/IMG_8555_jpg-scaled.jpg",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 5
+  },
+  {
+    "id": 7,
+    "titulo": "Pastel de platano",
+    "descripcion": "Delicioso pastel de platano",
+    "precio": 32000,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7x6786VLvfSL2E7XqCKdbO6W844Acv2y5aA&s",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 9
+  },
+  {
+    "id": 8,
+    "titulo": "Pastel de arandanos",
+    "descripcion": "Delicioso pastel de arandanos recolectados por temporeras mal pagadas",
+    "precio": 38000,
+    "imagen": "https://www.makebetterfood.com/recipes/purple-birthday-cake/purple-birthday-cake_large.webp",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 12
+  },
+  {
+    "id": 9,
+    "titulo": "Pastel de lechuga",
+    "descripcion": "Delicioso pastel de lechuga hidroponica para todos los veganos sensibles",
+    "precio": 17000,
+    "imagen": "https://i.pinimg.com/originals/de/b8/f0/deb8f0c91146407836867507d34360f2.jpg",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 1
+  },
+  {
+    "id": 10,
+    "titulo": "Pastel de tomate",
+    "descripcion": "Delicioso pastel de tomates caseros cosechados por haitianos sobreexplotados",
+    "precio": 180000,
+    "imagen": "https://i.imgur.com/5z6NP2I.jpeg",
+    "forma": "Cuadrado",
+    "tamanio": "Pequeño",
+    "stock": 1
+  }
+]
+
